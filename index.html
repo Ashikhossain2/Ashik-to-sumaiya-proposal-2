@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Will You Marry Me Sumaiya?</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body style="background:#ffe6ee;text-align:center;font-family:Arial;padding-top:40px;">
+
+<h1 style="color:#ff0066;font-size:32px;">Will You Marry Me, Sumaiya? 💍</h1>
+<p style="font-size:18px;">From Ashik Hossain ❤️</p>
+
+<img src="https://i.imgur.com/4AiXzf8.jpg" style="width:180px;border-radius:50%;border:3px solid #ff0066;">
+
+<br><br>
+
+<button id="yes" style="padding:15px 40px;font-size:20px;background:#ff0066;color:white;border:none;border-radius:30px;">
+YES 💖
+</button>
+
+<button id="no" style="padding:15px 40px;font-size:20px;border-radius:30px;">
+NO 😢
+</button>
+
+<script>
+let no = document.getElementById("no");
+
+// Make NO button impossible to click
+function runAway(){
+  let x = Math.random() * (window.innerWidth - 100);
+  let y = Math.random() * (window.innerHeight - 50);
+  no.style.position = "absolute";
+  no.style.left = x + "px";
+  no.style.top = y + "px";
+}
+
+no.addEventListener("touchstart", runAway);
+no.addEventListener("mouseover", runAway);
+no.addEventListener("click", runAway);
+
+document.getElementById("yes").onclick = function(){
+  alert("Sumaiya said YES! 💍❤️");
+};
+</script>
+
+</body>
+</html>
